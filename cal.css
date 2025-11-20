@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+    background-color: black;
+ }
+ .container{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 350px;
+    padding: 5px;
+    border: 10px black;
+    border-radius: 25px;
+    justify-content: center;
+    background-color: rgb(58, 57, 57);
+    
+ }
+ .container input{
+    background-color: rgb(188, 203, 221);
+    border-radius: 25px;
+    margin: 10px;
+    padding: 20px;
+    font-size: 24px;
+ }
+ .container input[type="text"]{
+    border: 1px rgb(0, 0, 0);
+    border-radius: 25px;
+    width: 300px;
+ }
+ h3{
+    background-color: rgb(229, 207, 207);
+    border-radius: 25px;
+    padding: 1%;
+    margin: 0%;
+    
+ }
+ .container input[class='maths']{
+    background-color: khaki;
+ }
+ body{
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+ }
+ .container input[class='clearing']{
+    background-color: darkgray;
+ }
+ .container input[class='equal']{
+    background-color: bisque; width: 250px;
+ }

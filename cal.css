@@ -47,3 +47,43 @@
  .container input[class='equal']{
     background-color: bisque; width: 250px;
  }
+ .historydisplay{
+    display: flexbox;
+    align-items: center;
+    border-radius: 25px;
+    resize: none;
+    width: auto;
+    border: 10px black;
+    background-color: rgb(255, 255, 255);
+    color: antiquewhite;
+    text-align: center;
+    margin: 10px;
+    padding: 20px;
+    
+ }
+ h6{
+   background-color: rgb(0, 0, 0);
+   text-align: center;
+   padding: 0px;
+   margin: 0px;
+   font-family: 'Courier New', Courier, monospace;
+ }
+button{
+    background-color: rgb(188, 203, 221);
+    border-radius: 25px;
+    margin: 10px;
+    padding: 20px;
+    font-size: 24px;
+}
+textarea{
+   display:flexbox; 
+   margin: auto; 
+   background-color: rgb(255, 255, 255);
+   color: black; 
+   resize: none;
+   border-radius: 40px; 
+   width: 200px;
+   text-align: justify;
+   font-family: 'Courier New', Courier, monospace;
+   font-size: large;
+}

@@ -6,29 +6,35 @@
         <script src="calscript.js"></script>
     </head>
     <body>
-    <div class="container">
-        <h3>CALCULATOR</h3>
-        <input type="text" id="main" value="" disabled style="color: black; background-color: beige;">
+        <div class="container">
+            <h3>CALCULATOR</h3>
+            <input type="text" id="main" value="" disabled style="color: black; background-color: beige;">
+            
+            <button onclick="showhistory()">H</button>
+            <div id="historydisplay">
+                <textarea id="history" disabled ></textarea>
+            </div>
+
+            <input type="button" value="1" onclick="display('1')">
+            <input type="button" value="2" onclick="display('2')">
+            <input type="button" value="3" onclick="display('3')">
+            <input type="button" value="4" onclick="display('4')">
+            <input type="button" value="5" onclick="display('5')">
+            <input type="button" value="6" onclick="display('6')">
+            <input type="button" value="7" onclick="display('7')">
+            <input type="button" value="8" onclick="display('8')">
+            <input type="button" value="9" onclick="display('9')">
+            <input type="button" value="0" onclick="display('0')">
+            <input type="button" value="." onclick="display('.')">
+            <input class="maths" type="button" value="+" onclick="display('+')" >
+            <input class="maths" type="button" value="-" onclick="display('-')" >
+            <input class="maths" type="button" value="*" onclick="display('*')"">
+            <input class="maths" type="button" value="/" onclick="display('/')"">
+            <input class="clearing" type="button" value="CLEAR" onclick="cleardigit()">
+            <input class="clearing" type="button" value="AC" onclick="cleardisplay()">
+            <input class="equal" type="button" value="ENTER" onclick="calculation()">    
+        </div>
         
-        <input type="button" value="1" onclick="display('1')">
-        <input type="button" value="2" onclick="display('2')">
-        <input type="button" value="3" onclick="display('3')">
-        <input type="button" value="4" onclick="display('4')">
-        <input type="button" value="5" onclick="display('5')">
-        <input type="button" value="6" onclick="display('6')">
-        <input type="button" value="7" onclick="display('7')">
-        <input type="button" value="8" onclick="display('8')">
-        <input type="button" value="9" onclick="display('9')">
-        <input type="button" value="0" onclick="display('0')">
-        <input type="button" value="." onclick="display('.')">
-        <input class="maths" type="button" value="+" onclick="display('+')" >
-        <input class="maths" type="button" value="-" onclick="display('-')" >
-        <input class="maths" type="button" value="*" onclick="display('*')"">
-        <input class="maths" type="button" value="/" onclick="display('/')"">
-        <input class="clearing" type="button" value="CLEAR" onclick="cleardigit()">
-        <input class="clearing" type="button" value="CLEAR ALL" onclick="cleardisplay()">
-        <input class="equal" type="button" value="ENTER" onclick="calculation()">
-        
-    </div>
+    
 </body>
 </html>
